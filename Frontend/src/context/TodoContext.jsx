@@ -37,10 +37,9 @@ export const TodoProvider = ({ children }) => {
     }
   };
 
-  useEffect(() => {
-    fetchTodos();
-  }, [token, user]);
-
+ setTimeout(()=>{
+  fetchTodos()
+ },5000)
   // Create Todo
   const createTodo = async (newTodo) => {
     try {
