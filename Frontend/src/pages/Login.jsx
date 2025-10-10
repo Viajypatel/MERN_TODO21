@@ -20,7 +20,6 @@ const Login = () => {
       if(res.status===200){
         toast.success('Login Successful! 🎉');
       const { token, user } = res.data;
-      console.log(res.data);
       login(user,token);
       localStorage.setItem('token', token);
       //alert('Login successful!');
