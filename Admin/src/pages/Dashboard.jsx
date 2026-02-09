@@ -29,7 +29,7 @@ const Dashboard = () => {
 
       {/* Stats Section */}
       <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
-        <div className="bg-blue-500 text-white p-6 rounded-xl shadow-lg">
+        <div className="bg-green-500 text-white p-6 rounded-xl shadow-lg">
           <h2 className="text-lg">Total Employees</h2>
           <p className="text-3xl font-bold text-white">{stats.totalEmployees}</p>
         </div>
